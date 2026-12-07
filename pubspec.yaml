@@ -1,0 +1,19 @@
+name: disaster_rescue_app
+description: Smart Multi-Disaster Rescue System
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.7.0
+  mqtt_client: ^10.2.0
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/building.json

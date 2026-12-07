@@ -1,0 +1,46 @@
+{
+  "building_id": "BLDG_TECH_PARK",
+  "floors": [{
+    "floor_number": 2,
+    "size": [38, 24],
+    "mesh_data": { "rooms": [
+      {"id":"Room_202","name":"Open Workspace","type":"office","x":-12,"z":6.5,"w":12,"d":9,
+       "doors":[{"wall":"n","at":4,"w":1.6}],
+       "windows":[{"wall":"s","at":-3,"w":2.4},{"wall":"s","at":3,"w":2.4},{"wall":"w","at":0,"w":2.4}]},
+      {"id":"Reception","name":"Reception","type":"lobby","x":0,"z":6.5,"w":12,"d":9,
+       "doors":[{"wall":"n","at":0,"w":2}],
+       "windows":[{"wall":"s","at":-3,"w":2.4},{"wall":"s","at":3,"w":2.4}]},
+      {"id":"Room_204","name":"Server Lab","type":"lab","x":12,"z":6.5,"w":12,"d":9,
+       "doors":[{"wall":"n","at":-4,"w":1.6}],
+       "windows":[{"wall":"s","at":-3,"w":2.4},{"wall":"s","at":3,"w":2.4},{"wall":"e","at":0,"w":2.4}]},
+      {"id":"Room_201","name":"Finance","type":"office","x":-12,"z":-6.5,"w":12,"d":9,
+       "doors":[{"wall":"s","at":4,"w":1.6}],
+       "windows":[{"wall":"n","at":-3,"w":2.4},{"wall":"n","at":3,"w":2.4},{"wall":"w","at":0,"w":2.4}]},
+      {"id":"Exit_Stair_A","name":"Fire Exit A","type":"exit","x":0,"z":-6.5,"w":12,"d":9,
+       "doors":[{"wall":"s","at":0,"w":2}],
+       "windows":[{"wall":"n","at":0,"w":2.4}]},
+      {"id":"Room_203","name":"HR","type":"office","x":12,"z":-6.5,"w":12,"d":9,
+       "doors":[{"wall":"s","at":-4,"w":1.6}],
+       "windows":[{"wall":"n","at":-3,"w":2.4},{"wall":"n","at":3,"w":2.4},{"wall":"e","at":0,"w":2.4}]},
+      {"id":"Hall_2","name":"Corridor West","type":"hall","x":-9,"z":0,"w":18,"d":4,"walls":["w"]},
+      {"id":"Hall_1","name":"Corridor East","type":"hall","x":9,"z":0,"w":18,"d":4,"walls":["e"]}
+    ]},
+    "navigation_graph": {
+      "nodes": [
+        {"id":"N_202","zone":"Room_202","pos":[-12,0,6.5],"is_exit":false},
+        {"id":"N_204","zone":"Room_204","pos":[12,0,6.5],"is_exit":false},
+        {"id":"N_HALL_2","zone":"Hall_2","pos":[-6,0,0],"is_exit":false},
+        {"id":"N_HALL_C","zone":"Hall_C","pos":[0,0,0],"is_exit":false},
+        {"id":"N_HALL_1","zone":"Hall_1","pos":[6,0,0],"is_exit":false},
+        {"id":"N_EXIT_A","zone":"Exit_Stair_A","pos":[0,0,-6.5],"is_exit":true}
+      ],
+      "edges": [
+        {"from":"N_202","to":"N_HALL_2","weight":9,"blocked":false},
+        {"from":"N_HALL_2","to":"N_HALL_C","weight":6,"blocked":false},
+        {"from":"N_HALL_C","to":"N_HALL_1","weight":6,"blocked":false},
+        {"from":"N_HALL_1","to":"N_204","weight":9,"blocked":false},
+        {"from":"N_HALL_C","to":"N_EXIT_A","weight":6.5,"blocked":false}
+      ]
+    }
+  }]
+}
